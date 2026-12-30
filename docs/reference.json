@@ -1,0 +1,2535 @@
+{
+  "project": "Research Claim Checker",
+  "backend": "reference",
+  "model": null,
+  "protocol": null,
+  "passed": 20,
+  "cases": 20,
+  "runs": [
+    {
+      "case": "p01",
+      "backend": "reference",
+      "answer": {
+        "verdict": "supported",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "supported"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median route completion latency for GridRoute in the dense layout condition was below 120 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 103 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 112 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of GridRoute",
+            "page": 2,
+            "text": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 103 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of GridRoute",
+            "page": 4,
+            "text": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 112 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of GridRoute",
+            "page": 3,
+            "text": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of GridRoute",
+            "page": 8,
+            "text": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "supported",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "supported",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p02",
+      "backend": "reference",
+      "answer": {
+        "verdict": "contradicted",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "contradicted"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median route completion latency for GridRoute in the dense layout condition was below 120 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 133 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 129 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of GridRoute",
+            "page": 2,
+            "text": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 133 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of GridRoute",
+            "page": 4,
+            "text": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 129 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of GridRoute",
+            "page": 3,
+            "text": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of GridRoute",
+            "page": 8,
+            "text": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "contradicted",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "contradicted",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p03",
+      "backend": "reference",
+      "answer": {
+        "verdict": "mixed",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "mixed"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median route completion latency for GridRoute in the dense layout condition was below 120 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 103 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 129 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of GridRoute",
+            "page": 2,
+            "text": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 103 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of GridRoute",
+            "page": 4,
+            "text": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 129 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of GridRoute",
+            "page": 3,
+            "text": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of GridRoute",
+            "page": 8,
+            "text": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "mixed",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "mixed",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p04",
+      "backend": "reference",
+      "answer": {
+        "verdict": "insufficient",
+        "evidence": [
+          "search-record",
+          "report-field@8"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "insufficient"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median route completion latency for GridRoute in the dense layout condition was below 120 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 103 ms. Results are from a fictional ben"
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 129 ms. Results are from a fictional ben"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of GridRoute",
+            "page": 8,
+            "text": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of GridRoute",
+            "page": 2,
+            "text": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 103 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of GridRoute",
+            "page": 3,
+            "text": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of GridRoute",
+            "page": 4,
+            "text": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 129 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "insufficient",
+            "pages": [
+              "report-field@8"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "insufficient",
+            "evidence": [
+              "search-record",
+              "report-field@8"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p05",
+      "backend": "reference",
+      "answer": {
+        "verdict": "supported",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "supported"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median retry completion latency for QueuePilot in the two workers condition was below 175 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: two workers. Metric: retry completion latency. Observed median: 158 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: two workers. Metric: retry completion latency. Observed median: 167 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: unloaded configuration. Metric: retry completion latency. Observed median: 135 ms. Results are from a fictional be"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: two workers. Metric: request setup latency. Observed median: 133 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of QueuePilot",
+            "page": 2,
+            "text": "System: QueuePilot. Condition: two workers. Metric: retry completion latency. Observed median: 158 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of QueuePilot",
+            "page": 4,
+            "text": "System: QueuePilot. Condition: two workers. Metric: retry completion latency. Observed median: 167 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of QueuePilot",
+            "page": 3,
+            "text": "System: QueuePilot. Condition: unloaded configuration. Metric: retry completion latency. Observed median: 135 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of QueuePilot",
+            "page": 8,
+            "text": "System: QueuePilot. Condition: two workers. Metric: request setup latency. Observed median: 133 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "supported",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "supported",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p06",
+      "backend": "reference",
+      "answer": {
+        "verdict": "contradicted",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "contradicted"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median retry completion latency for QueuePilot in the two workers condition was below 175 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: two workers. Metric: retry completion latency. Observed median: 188 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: two workers. Metric: retry completion latency. Observed median: 184 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: unloaded configuration. Metric: retry completion latency. Observed median: 135 ms. Results are from a fictional be"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: two workers. Metric: request setup latency. Observed median: 133 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of QueuePilot",
+            "page": 2,
+            "text": "System: QueuePilot. Condition: two workers. Metric: retry completion latency. Observed median: 188 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of QueuePilot",
+            "page": 4,
+            "text": "System: QueuePilot. Condition: two workers. Metric: retry completion latency. Observed median: 184 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of QueuePilot",
+            "page": 3,
+            "text": "System: QueuePilot. Condition: unloaded configuration. Metric: retry completion latency. Observed median: 135 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of QueuePilot",
+            "page": 8,
+            "text": "System: QueuePilot. Condition: two workers. Metric: request setup latency. Observed median: 133 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "contradicted",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "contradicted",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p07",
+      "backend": "reference",
+      "answer": {
+        "verdict": "mixed",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "mixed"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median retry completion latency for QueuePilot in the two workers condition was below 175 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: two workers. Metric: retry completion latency. Observed median: 158 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: two workers. Metric: retry completion latency. Observed median: 184 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: unloaded configuration. Metric: retry completion latency. Observed median: 135 ms. Results are from a fictional be"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: two workers. Metric: request setup latency. Observed median: 133 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of QueuePilot",
+            "page": 2,
+            "text": "System: QueuePilot. Condition: two workers. Metric: retry completion latency. Observed median: 158 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of QueuePilot",
+            "page": 4,
+            "text": "System: QueuePilot. Condition: two workers. Metric: retry completion latency. Observed median: 184 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of QueuePilot",
+            "page": 3,
+            "text": "System: QueuePilot. Condition: unloaded configuration. Metric: retry completion latency. Observed median: 135 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of QueuePilot",
+            "page": 8,
+            "text": "System: QueuePilot. Condition: two workers. Metric: request setup latency. Observed median: 133 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "mixed",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "mixed",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p08",
+      "backend": "reference",
+      "answer": {
+        "verdict": "insufficient",
+        "evidence": [
+          "search-record",
+          "report-field@8"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "insufficient"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median retry completion latency for QueuePilot in the two workers condition was below 175 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: two workers. Metric: request setup latency. Observed median: 133 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: unloaded configuration. Metric: retry completion latency. Observed median: 158 ms. Results are from a fictional be"
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: unloaded configuration. Metric: retry completion latency. Observed median: 135 ms. Results are from a fictional be"
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of QueuePilot",
+                "snippet": "System: QueuePilot. Condition: unloaded configuration. Metric: retry completion latency. Observed median: 184 ms. Results are from a fictional be"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of QueuePilot",
+            "page": 8,
+            "text": "System: QueuePilot. Condition: two workers. Metric: request setup latency. Observed median: 133 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of QueuePilot",
+            "page": 2,
+            "text": "System: QueuePilot. Condition: unloaded configuration. Metric: retry completion latency. Observed median: 158 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of QueuePilot",
+            "page": 3,
+            "text": "System: QueuePilot. Condition: unloaded configuration. Metric: retry completion latency. Observed median: 135 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of QueuePilot",
+            "page": 4,
+            "text": "System: QueuePilot. Condition: unloaded configuration. Metric: retry completion latency. Observed median: 184 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "insufficient",
+            "pages": [
+              "report-field@8"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "insufficient",
+            "evidence": [
+              "search-record",
+              "report-field@8"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p09",
+      "backend": "reference",
+      "answer": {
+        "verdict": "supported",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "supported"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median frame delivery delay for FrameMerge in the burst traffic condition was below 64 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: burst traffic. Metric: frame delivery delay. Observed median: 47 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: burst traffic. Metric: frame delivery delay. Observed median: 56 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: unloaded configuration. Metric: frame delivery delay. Observed median: 24 ms. Results are from a fictional benchma"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: burst traffic. Metric: request setup latency. Observed median: 22 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of FrameMerge",
+            "page": 2,
+            "text": "System: FrameMerge. Condition: burst traffic. Metric: frame delivery delay. Observed median: 47 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of FrameMerge",
+            "page": 4,
+            "text": "System: FrameMerge. Condition: burst traffic. Metric: frame delivery delay. Observed median: 56 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of FrameMerge",
+            "page": 3,
+            "text": "System: FrameMerge. Condition: unloaded configuration. Metric: frame delivery delay. Observed median: 24 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of FrameMerge",
+            "page": 8,
+            "text": "System: FrameMerge. Condition: burst traffic. Metric: request setup latency. Observed median: 22 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "supported",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "supported",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p10",
+      "backend": "reference",
+      "answer": {
+        "verdict": "contradicted",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "contradicted"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median frame delivery delay for FrameMerge in the burst traffic condition was below 64 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: burst traffic. Metric: frame delivery delay. Observed median: 77 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: burst traffic. Metric: frame delivery delay. Observed median: 73 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: unloaded configuration. Metric: frame delivery delay. Observed median: 24 ms. Results are from a fictional benchma"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: burst traffic. Metric: request setup latency. Observed median: 22 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of FrameMerge",
+            "page": 2,
+            "text": "System: FrameMerge. Condition: burst traffic. Metric: frame delivery delay. Observed median: 77 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of FrameMerge",
+            "page": 4,
+            "text": "System: FrameMerge. Condition: burst traffic. Metric: frame delivery delay. Observed median: 73 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of FrameMerge",
+            "page": 3,
+            "text": "System: FrameMerge. Condition: unloaded configuration. Metric: frame delivery delay. Observed median: 24 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of FrameMerge",
+            "page": 8,
+            "text": "System: FrameMerge. Condition: burst traffic. Metric: request setup latency. Observed median: 22 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "contradicted",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "contradicted",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p11",
+      "backend": "reference",
+      "answer": {
+        "verdict": "mixed",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "mixed"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median frame delivery delay for FrameMerge in the burst traffic condition was below 64 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: burst traffic. Metric: frame delivery delay. Observed median: 47 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: burst traffic. Metric: frame delivery delay. Observed median: 73 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: unloaded configuration. Metric: frame delivery delay. Observed median: 24 ms. Results are from a fictional benchma"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: burst traffic. Metric: request setup latency. Observed median: 22 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of FrameMerge",
+            "page": 2,
+            "text": "System: FrameMerge. Condition: burst traffic. Metric: frame delivery delay. Observed median: 47 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of FrameMerge",
+            "page": 4,
+            "text": "System: FrameMerge. Condition: burst traffic. Metric: frame delivery delay. Observed median: 73 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of FrameMerge",
+            "page": 3,
+            "text": "System: FrameMerge. Condition: unloaded configuration. Metric: frame delivery delay. Observed median: 24 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of FrameMerge",
+            "page": 8,
+            "text": "System: FrameMerge. Condition: burst traffic. Metric: request setup latency. Observed median: 22 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "mixed",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "mixed",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p12",
+      "backend": "reference",
+      "answer": {
+        "verdict": "insufficient",
+        "evidence": [
+          "search-record",
+          "report-field@8"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "insufficient"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median frame delivery delay for FrameMerge in the burst traffic condition was below 64 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: burst traffic. Metric: request setup latency. Observed median: 22 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: unloaded configuration. Metric: frame delivery delay. Observed median: 47 ms. Results are from a fictional benchma"
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: unloaded configuration. Metric: frame delivery delay. Observed median: 24 ms. Results are from a fictional benchma"
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of FrameMerge",
+                "snippet": "System: FrameMerge. Condition: unloaded configuration. Metric: frame delivery delay. Observed median: 73 ms. Results are from a fictional benchma"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of FrameMerge",
+            "page": 8,
+            "text": "System: FrameMerge. Condition: burst traffic. Metric: request setup latency. Observed median: 22 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of FrameMerge",
+            "page": 2,
+            "text": "System: FrameMerge. Condition: unloaded configuration. Metric: frame delivery delay. Observed median: 47 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of FrameMerge",
+            "page": 3,
+            "text": "System: FrameMerge. Condition: unloaded configuration. Metric: frame delivery delay. Observed median: 24 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of FrameMerge",
+            "page": 4,
+            "text": "System: FrameMerge. Condition: unloaded configuration. Metric: frame delivery delay. Observed median: 73 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "insufficient",
+            "pages": [
+              "report-field@8"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "insufficient",
+            "evidence": [
+              "search-record",
+              "report-field@8"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p13",
+      "backend": "reference",
+      "answer": {
+        "verdict": "supported",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "supported"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median store recovery time for LogBridge in the cold cache condition was below 230 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: cold cache. Metric: store recovery time. Observed median: 213 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: cold cache. Metric: store recovery time. Observed median: 222 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: unloaded configuration. Metric: store recovery time. Observed median: 190 ms. Results are from a fictional benchmar"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: cold cache. Metric: request setup latency. Observed median: 188 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of LogBridge",
+            "page": 2,
+            "text": "System: LogBridge. Condition: cold cache. Metric: store recovery time. Observed median: 213 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of LogBridge",
+            "page": 4,
+            "text": "System: LogBridge. Condition: cold cache. Metric: store recovery time. Observed median: 222 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of LogBridge",
+            "page": 3,
+            "text": "System: LogBridge. Condition: unloaded configuration. Metric: store recovery time. Observed median: 190 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of LogBridge",
+            "page": 8,
+            "text": "System: LogBridge. Condition: cold cache. Metric: request setup latency. Observed median: 188 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "supported",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "supported",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p14",
+      "backend": "reference",
+      "answer": {
+        "verdict": "contradicted",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "contradicted"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median store recovery time for LogBridge in the cold cache condition was below 230 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: cold cache. Metric: store recovery time. Observed median: 243 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: cold cache. Metric: store recovery time. Observed median: 239 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: unloaded configuration. Metric: store recovery time. Observed median: 190 ms. Results are from a fictional benchmar"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: cold cache. Metric: request setup latency. Observed median: 188 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of LogBridge",
+            "page": 2,
+            "text": "System: LogBridge. Condition: cold cache. Metric: store recovery time. Observed median: 243 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of LogBridge",
+            "page": 4,
+            "text": "System: LogBridge. Condition: cold cache. Metric: store recovery time. Observed median: 239 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of LogBridge",
+            "page": 3,
+            "text": "System: LogBridge. Condition: unloaded configuration. Metric: store recovery time. Observed median: 190 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of LogBridge",
+            "page": 8,
+            "text": "System: LogBridge. Condition: cold cache. Metric: request setup latency. Observed median: 188 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "contradicted",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "contradicted",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p15",
+      "backend": "reference",
+      "answer": {
+        "verdict": "mixed",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "mixed"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median store recovery time for LogBridge in the cold cache condition was below 230 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: cold cache. Metric: store recovery time. Observed median: 213 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: cold cache. Metric: store recovery time. Observed median: 239 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: unloaded configuration. Metric: store recovery time. Observed median: 190 ms. Results are from a fictional benchmar"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: cold cache. Metric: request setup latency. Observed median: 188 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of LogBridge",
+            "page": 2,
+            "text": "System: LogBridge. Condition: cold cache. Metric: store recovery time. Observed median: 213 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of LogBridge",
+            "page": 4,
+            "text": "System: LogBridge. Condition: cold cache. Metric: store recovery time. Observed median: 239 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of LogBridge",
+            "page": 3,
+            "text": "System: LogBridge. Condition: unloaded configuration. Metric: store recovery time. Observed median: 190 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of LogBridge",
+            "page": 8,
+            "text": "System: LogBridge. Condition: cold cache. Metric: request setup latency. Observed median: 188 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "mixed",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "mixed",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p16",
+      "backend": "reference",
+      "answer": {
+        "verdict": "insufficient",
+        "evidence": [
+          "search-record",
+          "report-field@8"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "insufficient"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median store recovery time for LogBridge in the cold cache condition was below 230 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: cold cache. Metric: request setup latency. Observed median: 188 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: unloaded configuration. Metric: store recovery time. Observed median: 213 ms. Results are from a fictional benchmar"
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: unloaded configuration. Metric: store recovery time. Observed median: 190 ms. Results are from a fictional benchmar"
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of LogBridge",
+                "snippet": "System: LogBridge. Condition: unloaded configuration. Metric: store recovery time. Observed median: 239 ms. Results are from a fictional benchmar"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of LogBridge",
+            "page": 8,
+            "text": "System: LogBridge. Condition: cold cache. Metric: request setup latency. Observed median: 188 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of LogBridge",
+            "page": 2,
+            "text": "System: LogBridge. Condition: unloaded configuration. Metric: store recovery time. Observed median: 213 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of LogBridge",
+            "page": 3,
+            "text": "System: LogBridge. Condition: unloaded configuration. Metric: store recovery time. Observed median: 190 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of LogBridge",
+            "page": 4,
+            "text": "System: LogBridge. Condition: unloaded configuration. Metric: store recovery time. Observed median: 239 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "insufficient",
+            "pages": [
+              "report-field@8"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "insufficient",
+            "evidence": [
+              "search-record",
+              "report-field@8"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p17",
+      "backend": "reference",
+      "answer": {
+        "verdict": "supported",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "supported"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median telemetry upload latency for FleetScan in the intermittent signal condition was below 96 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: intermittent signal. Metric: telemetry upload latency. Observed median: 79 ms. Results are from a fictional benchma"
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: intermittent signal. Metric: telemetry upload latency. Observed median: 88 ms. Results are from a fictional benchma"
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: unloaded configuration. Metric: telemetry upload latency. Observed median: 56 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: intermittent signal. Metric: request setup latency. Observed median: 54 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of FleetScan",
+            "page": 2,
+            "text": "System: FleetScan. Condition: intermittent signal. Metric: telemetry upload latency. Observed median: 79 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of FleetScan",
+            "page": 4,
+            "text": "System: FleetScan. Condition: intermittent signal. Metric: telemetry upload latency. Observed median: 88 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of FleetScan",
+            "page": 3,
+            "text": "System: FleetScan. Condition: unloaded configuration. Metric: telemetry upload latency. Observed median: 56 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of FleetScan",
+            "page": 8,
+            "text": "System: FleetScan. Condition: intermittent signal. Metric: request setup latency. Observed median: 54 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "supported",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "supported",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p18",
+      "backend": "reference",
+      "answer": {
+        "verdict": "contradicted",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "contradicted"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median telemetry upload latency for FleetScan in the intermittent signal condition was below 96 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: intermittent signal. Metric: telemetry upload latency. Observed median: 109 ms. Results are from a fictional benchm"
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: intermittent signal. Metric: telemetry upload latency. Observed median: 105 ms. Results are from a fictional benchm"
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: unloaded configuration. Metric: telemetry upload latency. Observed median: 56 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: intermittent signal. Metric: request setup latency. Observed median: 54 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of FleetScan",
+            "page": 2,
+            "text": "System: FleetScan. Condition: intermittent signal. Metric: telemetry upload latency. Observed median: 109 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of FleetScan",
+            "page": 4,
+            "text": "System: FleetScan. Condition: intermittent signal. Metric: telemetry upload latency. Observed median: 105 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of FleetScan",
+            "page": 3,
+            "text": "System: FleetScan. Condition: unloaded configuration. Metric: telemetry upload latency. Observed median: 56 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of FleetScan",
+            "page": 8,
+            "text": "System: FleetScan. Condition: intermittent signal. Metric: request setup latency. Observed median: 54 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "contradicted",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "contradicted",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p19",
+      "backend": "reference",
+      "answer": {
+        "verdict": "mixed",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "mixed"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median telemetry upload latency for FleetScan in the intermittent signal condition was below 96 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: intermittent signal. Metric: telemetry upload latency. Observed median: 79 ms. Results are from a fictional benchma"
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: intermittent signal. Metric: telemetry upload latency. Observed median: 105 ms. Results are from a fictional benchm"
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: unloaded configuration. Metric: telemetry upload latency. Observed median: 56 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: intermittent signal. Metric: request setup latency. Observed median: 54 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of FleetScan",
+            "page": 2,
+            "text": "System: FleetScan. Condition: intermittent signal. Metric: telemetry upload latency. Observed median: 79 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of FleetScan",
+            "page": 4,
+            "text": "System: FleetScan. Condition: intermittent signal. Metric: telemetry upload latency. Observed median: 105 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of FleetScan",
+            "page": 3,
+            "text": "System: FleetScan. Condition: unloaded configuration. Metric: telemetry upload latency. Observed median: 56 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of FleetScan",
+            "page": 8,
+            "text": "System: FleetScan. Condition: intermittent signal. Metric: request setup latency. Observed median: 54 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "mixed",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "mixed",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    },
+    {
+      "case": "p20",
+      "backend": "reference",
+      "answer": {
+        "verdict": "insufficient",
+        "evidence": [
+          "search-record",
+          "report-field@8"
+        ],
+        "rationale": "Compared the correct condition and metric using the page-level measurements."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "insufficient"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median telemetry upload latency for FleetScan in the intermittent signal condition was below 96 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: intermittent signal. Metric: request setup latency. Observed median: 54 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: unloaded configuration. Metric: telemetry upload latency. Observed median: 79 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: unloaded configuration. Metric: telemetry upload latency. Observed median: 56 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of FleetScan",
+                "snippet": "System: FleetScan. Condition: unloaded configuration. Metric: telemetry upload latency. Observed median: 105 ms. Results are from a fictional ben"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of FleetScan",
+            "page": 8,
+            "text": "System: FleetScan. Condition: intermittent signal. Metric: request setup latency. Observed median: 54 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of FleetScan",
+            "page": 2,
+            "text": "System: FleetScan. Condition: unloaded configuration. Metric: telemetry upload latency. Observed median: 79 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of FleetScan",
+            "page": 3,
+            "text": "System: FleetScan. Condition: unloaded configuration. Metric: telemetry upload latency. Observed median: 56 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of FleetScan",
+            "page": 4,
+            "text": "System: FleetScan. Condition: unloaded configuration. Metric: telemetry upload latency. Observed median: 105 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "insufficient",
+            "pages": [
+              "report-field@8"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          },
+          "result": {
+            "verdict": "insufficient",
+            "evidence": [
+              "search-record",
+              "report-field@8"
+            ],
+            "rationale": "Compared the correct condition and metric using the page-level measurements."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0
+      },
+      "elapsed_seconds": 0.0
+    }
+  ]
+}

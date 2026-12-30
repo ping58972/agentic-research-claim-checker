@@ -1,0 +1,4 @@
+[
+  {"document":"atlas-a","page":2,"title":"Atlas delivery benchmark","text":"In the peak load test, Atlas had a median route delay of 93 ms across 240 trials."},
+  {"document":"atlas-b","page":4,"title":"Atlas in idle mode","text":"For the idle load condition, Atlas had a median route delay of 60 ms across 100 trials."}
+]

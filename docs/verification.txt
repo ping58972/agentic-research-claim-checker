@@ -1,0 +1,11 @@
+Python 3.14.3
+test_mixed_requires_distinct_opened_measurements (test_policy.RetrievalTests.test_mixed_requires_distinct_opened_measurements) ... ok
+test_stable_page_ids_and_unopened_citation (test_policy.RetrievalTests.test_stable_page_ids_and_unopened_citation) ... ok
+test_finish_validates_array_and_prevents_further_effects (test_runtime.RuntimeTests.test_finish_validates_array_and_prevents_further_effects) ... ok
+test_model_endpoint_requires_http_loopback (test_runtime.RuntimeTests.test_model_endpoint_requires_http_loopback) ... ok
+test_validates_before_dispatch_and_enforces_budget (test_runtime.RuntimeTests.test_validates_before_dispatch_and_enforces_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK

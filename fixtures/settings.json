@@ -1,0 +1,7 @@
+[
+  {"system":"GridRoute", "metric":"route completion latency", "unit":"ms", "condition":"dense layout", "bound":120},
+  {"system":"QueuePilot", "metric":"retry completion latency", "unit":"ms", "condition":"two workers", "bound":175},
+  {"system":"FrameMerge", "metric":"frame delivery delay", "unit":"ms", "condition":"burst traffic", "bound":64},
+  {"system":"LogBridge", "metric":"store recovery time", "unit":"ms", "condition":"cold cache", "bound":230},
+  {"system":"FleetScan", "metric":"telemetry upload latency", "unit":"ms", "condition":"intermittent signal", "bound":96}
+]

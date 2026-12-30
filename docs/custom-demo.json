@@ -1,0 +1,99 @@
+{
+  "project": "Research Claim Checker",
+  "backend": "llm",
+  "model": "qwen3-4b-instruct",
+  "protocol": "json",
+  "passed": 1,
+  "cases": 1,
+  "runs": [
+    {
+      "case": "p01",
+      "backend": "llm",
+      "answer": {
+        "verdict": "supported",
+        "evidence": [
+          "search-record",
+          "atlas-a@2"
+        ],
+        "rationale": "Peak load median route delay was 93 ms, below 100 ms, as measured in 240 trials."
+      },
+      "scores": {
+        "pass": true,
+        "expected_verdict": null,
+        "criterion": "valid citation receipt"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "Atlas median route delay peak load below 100 ms"
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "atlas-a@2",
+                "title": "Atlas delivery benchmark",
+                "snippet": "In the peak load test, Atlas had a median route delay of 93 ms across 240 trials."
+              },
+              {
+                "id": "atlas-b@4",
+                "title": "Atlas in idle mode",
+                "snippet": "For the idle load condition, Atlas had a median route delay of 60 ms across 100 trials."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "atlas-a@2"
+          },
+          "result": {
+            "ref": "atlas-a@2",
+            "title": "Atlas delivery benchmark",
+            "page": 2,
+            "text": "In the peak load test, Atlas had a median route delay of 93 ms across 240 trials."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "atlas-b@4"
+          },
+          "result": {
+            "ref": "atlas-b@4",
+            "title": "Atlas in idle mode",
+            "page": 4,
+            "text": "For the idle load condition, Atlas had a median route delay of 60 ms across 100 trials."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "supported",
+            "pages": [
+              "atlas-a@2"
+            ],
+            "rationale": "Peak load median route delay was 93 ms, below 100 ms, as measured in 240 trials."
+          },
+          "result": {
+            "verdict": "supported",
+            "evidence": [
+              "search-record",
+              "atlas-a@2"
+            ],
+            "rationale": "Peak load median route delay was 93 ms, below 100 ms, as measured in 240 trials."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 4,
+        "prompt_tokens": 1579,
+        "completion_tokens": 140
+      },
+      "elapsed_seconds": 6.281
+    }
+  ]
+}

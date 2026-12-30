@@ -1,0 +1,518 @@
+{
+  "project": "Research Claim Checker",
+  "backend": "llm",
+  "model": "qwen3-4b-instruct",
+  "protocol": "json",
+  "passed": 2,
+  "cases": 4,
+  "runs": [
+    {
+      "case": "p01",
+      "backend": "llm",
+      "answer": {
+        "verdict": "supported",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Both Alder and Weir labs report median route completion latency in dense layout below 120 ms (103 ms and 112 ms respectively)."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "supported"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median route completion latency for GridRoute in the dense layout condition was below 120 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 103 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 112 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of GridRoute",
+            "page": 2,
+            "text": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 103 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of GridRoute",
+            "page": 4,
+            "text": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 112 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of GridRoute",
+            "page": 8,
+            "text": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of GridRoute",
+            "page": 3,
+            "text": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "supported",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Both Alder and Weir labs report median route completion latency in dense layout below 120 ms (103 ms and 112 ms respectively)."
+          },
+          "result": {
+            "verdict": "supported",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Both Alder and Weir labs report median route completion latency in dense layout below 120 ms (103 ms and 112 ms respectively)."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 6,
+        "prompt_tokens": 3975,
+        "completion_tokens": 205
+      },
+      "elapsed_seconds": 29.304
+    },
+    {
+      "case": "p02",
+      "backend": "llm",
+      "answer": {
+        "verdict": "contradicted",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-weir@4"
+        ],
+        "rationale": "Both Alder and Weir labs report median latencies (133 ms and 129 ms) above 120 ms in dense layout, contradicting the claim."
+      },
+      "scores": {
+        "pass": true,
+        "verdict_ok": true,
+        "citation_ok": true,
+        "expected_verdict": "contradicted"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median route completion latency for GridRoute in the dense layout condition was below 120 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 133 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 129 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of GridRoute",
+            "page": 2,
+            "text": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 133 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of GridRoute",
+            "page": 4,
+            "text": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 129 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of GridRoute",
+            "page": 8,
+            "text": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of GridRoute",
+            "page": 3,
+            "text": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "contradicted",
+            "pages": [
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Both Alder and Weir labs report median latencies (133 ms and 129 ms) above 120 ms in dense layout, contradicting the claim."
+          },
+          "result": {
+            "verdict": "contradicted",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-weir@4"
+            ],
+            "rationale": "Both Alder and Weir labs report median latencies (133 ms and 129 ms) above 120 ms in dense layout, contradicting the claim."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 6,
+        "prompt_tokens": 3975,
+        "completion_tokens": 213
+      },
+      "elapsed_seconds": 16.372
+    },
+    {
+      "case": "p03",
+      "backend": "llm",
+      "answer": {
+        "verdict": "supported",
+        "evidence": [
+          "search-record",
+          "report-alder@2"
+        ],
+        "rationale": "Alder Lab reports median latency of 103 ms in dense layout, below 120 ms."
+      },
+      "scores": {
+        "pass": false,
+        "verdict_ok": false,
+        "citation_ok": false,
+        "expected_verdict": "mixed"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median route completion latency for GridRoute in the dense layout condition was below 120 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 103 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 129 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of GridRoute",
+            "page": 2,
+            "text": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 103 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of GridRoute",
+            "page": 4,
+            "text": "System: GridRoute. Condition: dense layout. Metric: route completion latency. Observed median: 129 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of GridRoute",
+            "page": 8,
+            "text": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of GridRoute",
+            "page": 3,
+            "text": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "supported",
+            "pages": [
+              "report-alder@2"
+            ],
+            "rationale": "Alder Lab reports median latency of 103 ms in dense layout, below 120 ms."
+          },
+          "result": {
+            "verdict": "supported",
+            "evidence": [
+              "search-record",
+              "report-alder@2"
+            ],
+            "rationale": "Alder Lab reports median latency of 103 ms in dense layout, below 120 ms."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 6,
+        "prompt_tokens": 3975,
+        "completion_tokens": 189
+      },
+      "elapsed_seconds": 13.439
+    },
+    {
+      "case": "p04",
+      "backend": "llm",
+      "answer": {
+        "verdict": "contradicted",
+        "evidence": [
+          "search-record",
+          "report-alder@2",
+          "report-depot@3",
+          "report-weir@4"
+        ],
+        "rationale": "No measurement for dense layout condition; all route completion latencies are from unloaded configurations."
+      },
+      "scores": {
+        "pass": false,
+        "verdict_ok": false,
+        "citation_ok": true,
+        "expected_verdict": "insufficient"
+      },
+      "error": null,
+      "trace": [
+        {
+          "tool": "search",
+          "args": {
+            "query": "The median route completion latency for GridRoute in the dense layout condition was below 120 ms."
+          },
+          "result": {
+            "ref": "search-record",
+            "pages": [
+              {
+                "id": "report-field@8",
+                "title": "Field Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+              },
+              {
+                "id": "report-alder@2",
+                "title": "Alder Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 103 ms. Results are from a fictional ben"
+              },
+              {
+                "id": "report-depot@3",
+                "title": "Depot Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benc"
+              },
+              {
+                "id": "report-weir@4",
+                "title": "Weir Lab measurement of GridRoute",
+                "snippet": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 129 ms. Results are from a fictional ben"
+              }
+            ]
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-field@8"
+          },
+          "result": {
+            "ref": "report-field@8",
+            "title": "Field Lab measurement of GridRoute",
+            "page": 8,
+            "text": "System: GridRoute. Condition: dense layout. Metric: request setup latency. Observed median: 78 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-alder@2"
+          },
+          "result": {
+            "ref": "report-alder@2",
+            "title": "Alder Lab measurement of GridRoute",
+            "page": 2,
+            "text": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 103 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-depot@3"
+          },
+          "result": {
+            "ref": "report-depot@3",
+            "title": "Depot Lab measurement of GridRoute",
+            "page": 3,
+            "text": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 80 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "read_page",
+          "args": {
+            "page_id": "report-weir@4"
+          },
+          "result": {
+            "ref": "report-weir@4",
+            "title": "Weir Lab measurement of GridRoute",
+            "page": 4,
+            "text": "System: GridRoute. Condition: unloaded configuration. Metric: route completion latency. Observed median: 129 ms. Results are from a fictional benchmark."
+          }
+        },
+        {
+          "tool": "finish",
+          "args": {
+            "verdict": "contradicted",
+            "pages": [
+              "report-alder@2",
+              "report-depot@3",
+              "report-weir@4"
+            ],
+            "rationale": "No measurement for dense layout condition; all route completion latencies are from unloaded configurations."
+          },
+          "result": {
+            "verdict": "contradicted",
+            "evidence": [
+              "search-record",
+              "report-alder@2",
+              "report-depot@3",
+              "report-weir@4"
+            ],
+            "rationale": "No measurement for dense layout condition; all route completion latencies are from unloaded configurations."
+          }
+        }
+      ],
+      "model_usage": {
+        "requests": 6,
+        "prompt_tokens": 3956,
+        "completion_tokens": 195
+      },
+      "elapsed_seconds": 11.734
+    }
+  ]
+}
